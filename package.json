@@ -1,0 +1,12 @@
+{
+  "name": "consumo-api-json-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Consumo de API json-server con JavaScript (fetch) - operaciones CRUD",
+  "scripts": {
+    "api": "json-server --watch db.json --port 3000"
+  },
+  "devDependencies": {
+    "json-server": "0.17.4"
+  }
+}

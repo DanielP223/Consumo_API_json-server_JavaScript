@@ -1,0 +1,22 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Introducción a json-server",
+      "body": "json-server permite crear una API REST falsa en segundos a partir de un archivo JSON.",
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "title": "Peticiones HTTP con fetch",
+      "body": "La API fetch de JavaScript permite hacer peticiones asíncronas a un servidor.",
+      "userId": 1
+    },
+    {
+      "id": 3,
+      "title": "Operaciones CRUD",
+      "body": "CRUD significa Create, Read, Update y Delete: las cuatro operaciones básicas.",
+      "userId": 2
+    }
+  ]
+}
